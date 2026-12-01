@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Decentralized Certificate Verification
 
 A learning-focused Ethereum DApp contract that lets approved institutions issue, verify, and revoke certificate fingerprints.
@@ -46,3 +47,7 @@ console.log({ certificateId, documentHash });
 
 ## Before production
 This is an educational prototype, not an audited credential system. Add a frontend, wallet connection, issuer governance, stronger identity verification, rate limiting, privacy review, and independent smart-contract audit before real use.
+=======
+# Decentralized-Certificate-Verification
+blockchain project
+>>>>>>> 1cf3ebf891aae144c369f4e93f9b36fb75dd106b
