@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fc;
+  color: #17233d;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  background: #101c35;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.navbar h2 {
+  color: #68a5ff;
+  font-size: 25px;
+}
+
+button {
+  border: none;
+  padding: 13px 20px;
+  background: #2864e8;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #164cc4;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.connect-btn {
+  background: #ffffff;
+  color: #17233d;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 15px 55px;
+}
+
+.tagline {
+  color: #2864e8;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.hero p:last-child {
+  color: #68758c;
+  line-height: 1.7;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #77839a;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce3ef;
+  border-radius: 6px;
+  margin-bottom: 13px;
+  outline: none;
+}
+
+.card input:focus {
+  border-color: #2864e8;
+}
+
+.card button {
+  width: 100%;
+}
+
+.revoke-btn {
+  background: #dc4545;
+}
+
+.revoke-btn:hover {
+  background: #b82c2c;
+}
+
+.message {
+  margin: 30px 0;
+  padding: 16px;
+  background: #e3edff;
+  border-radius: 8px;
+  color: #164cc4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.result {
+  margin: 25px 0;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.result h2 {
+  margin-bottom: 12px;
+}
+
+.valid {
+  color: #16884b;
+}
+
+.invalid {
+  color: #dc4545;
+}
+
+footer {
+  text-align: center;
+  padding: 55px 0 25px;
+  color: #8792a6;
+}
+
+@media (max-width: 850px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
